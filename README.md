@@ -10,7 +10,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/tshi-dev/goodness-library" alt="AGPL-3.0 licence"></a>
   <img src="https://img.shields.io/badge/PWA-installable-1f4d33" alt="Installable web app">
   <img src="https://img.shields.io/badge/hosting-Vercel_free-000000?logo=vercel" alt="Free hosting on Vercel">
-  <img src="https://img.shields.io/badge/لغة-العربية-b8913a" alt="Arabic">
+  <img src="https://img.shields.io/badge/Arabic-RTL-b8913a" alt="Arabic, right to left">
 </p>
 
 <p align="center"><a href="#كيف-تصنع-مكتبة">العربية</a> | <a href="#make-a-library">English</a></p>
