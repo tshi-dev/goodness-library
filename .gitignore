@@ -1,0 +1,7 @@
+node_modules/
+*/quran-site/
+_template/site/img/
+.vercel
+.env*
+__pycache__/
+*.part

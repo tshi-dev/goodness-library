@@ -1,0 +1,13 @@
+{
+ "name": "فلان بن فلان",
+ "short_name": "مكتبة فلان",
+ "form": "m",
+ "site_url": "https://your-library.vercel.app",
+ "city": "الرياض",
+ "ehsan": "https://ehsan.sa/",
+ "bg": "#f7f3e9",
+ "colors": {},
+ "version": 1,
+ "share_name": "فلان بن فلان",
+ "vapid_public": ""
+}
